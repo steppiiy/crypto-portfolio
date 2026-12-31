@@ -1,0 +1,28 @@
+name: crypto_portfolio
+description: "Il mio Portfolio Crypto — app personale per tracciare holdings in EUR o USD."
+publish_to: 'none'
+version: 1.4.0+2006
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  provider: ^6.1.2
+  shared_preferences: ^2.3.2
+  http: ^1.2.2
+  intl: ^0.20.2
+  fl_chart: ^1.2.0
+  file_picker: ^8.1.7
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
